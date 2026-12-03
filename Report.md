@@ -34,7 +34,7 @@
 
 ## 3. Лістинг методів розбору й перевірки
 
-Усі методи реалізовано у класі `Program` проєкту `Practice07` ([Practice07/Program.cs](Practice07/Program.cs)) з детальними коментарями українською мовою:
+Усі методи реалізовано у класі `Program` проєкту `Practice09` ([Practice09/Program.cs](Practice09/Program.cs)) з детальними коментарями українською мовою:
 - `TrySplitFields(string line, int expected, out string[] fields)` — розбиття рядка за `;`, обрізання пробілів (`Trim()`) та перевірка кількості полів.
 - `TryParseAmount(string text, out decimal amount)` — розбір грошової суми з крапкою (`1250.00`) або комою (`1250,00`) і відкидання від'ємних значень.
 - `ValidateDate(string text, out DateTime date)` — перевірка дати у форматі `dd.MM.yyyy` (відкидає неіснуючі дати, майбутні дати та дати до 2020 року з окремим повідомленням для кожного випадку).

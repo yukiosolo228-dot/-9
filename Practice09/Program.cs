@@ -4,7 +4,7 @@ using System.Globalization;
 using System.IO;
 using System.Text;
 
-namespace Practice07
+namespace Practice09
 {
     /// <summary>
     /// Категорія помилки розбору рядка (для самостійного завдання 2).
